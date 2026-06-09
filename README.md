@@ -108,8 +108,8 @@ Forecasting pipeline scaled to distributed compute — PySpark feature engineeri
 
 I write about the intersection of data science, business strategy, and operational leadership.
 
-- 📝 [Why I build forecasting models backwards — starting with the dollar impact](https://medium.com/@BawelileGule)
-- 📝 [What 7 years of running operations taught me about data](https://medium.com/@BawelileGule)
+- 📝 [Why I build forecasting models backwards — starting with the dollar impact](https://bit.ly/BawelileArticle1)
+- 📝 [What 7 years of running operations taught me about data](https://bit.ly/3PSRmqe)
 - 📝 [The question every data scientist should ask before touching a dataset](https://medium.com/@BawelileGule)
 
 ---
